@@ -24,9 +24,9 @@
   "state": "ok"
  },
  "Rippling": {
-  "detail": "Partially Degraded Service. Outage on US device orders; Delayed device check-in updates in Device Management",
+  "detail": "All Systems Operational",
   "errs": 0,
-  "state": "issue"
+  "state": "ok"
  },
  "UKG": {
   "detail": "reachable",
